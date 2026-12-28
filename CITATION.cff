@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "To cite this research catalogue, use the following metadata."
+title: "Historical Bitcoin and Windows XP cryptography research"
+type: dataset
+authors:
+  - family-names: Lemariey
+    given-names: Mélik
+    website: "https://meliklemariey.com"
+date-released: 2026-12-28
+version: "2026.12.28"
+repository-code: "https://github.com/Melik159/bitcoin-xp-cryptography-research"
+url: "https://github.com/Melik159/bitcoin-xp-cryptography-research"
+abstract: "A status catalogue of historical Bitcoin, Windows XP SP3, CryptGenRandom, OpenSSL 0.9.8h, reproducibility experiments and system metrology."
+keywords:
+  - Bitcoin
+  - Windows XP
+  - CryptGenRandom
+  - OpenSSL
+  - reproducibility
+  - metrology
